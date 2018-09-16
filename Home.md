@@ -2,7 +2,7 @@
 
 ## ##DESCRIPTION OF THE COMMAND 'dir' ALONG WITH ITS OPTIONS, 'L','m','n','N','o'
 
-=> THE 'dir' is a command prompt # command used to display the list of#  files and # sub-folders contained in the folder.
+ THE 'dir' is a # command prompt  command used to display the list of #  files and  # sub-folders contained in the folder.
 
 ### 1) L : (Dereference) When showing file information for a symbolic link,show information for the file the file rather than for the link itself.
 
